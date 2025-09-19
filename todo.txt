@@ -1,0 +1,412 @@
+# Crowd Unlock Speakeasy Game – Digital Product Brief (for Cursor)
+
+> **Goal:** Build a browser-based, mobile-first endless runner ("Subway Surfer" style) featuring a mischievous bear racing through a forest speakeasy path. Community gameplay adds points to a shared progress bar that unlocks tiered site-wide discounts and freebies on specific calendar dates. Players must submit email to post scores and receive the currently-unlocked coupon.
+
+---
+
+## 0) Editorial Calendar & Campaign Rhythm
+
+* **10/10/2025 – Crowd Unlock #1: Introducing the Challenge**
+
+  * Launch teaser landing page + playable Level 1 (single-door intro animation).
+  * Shared progress bar visible; Tier thresholds clearly shown (locked states).
+* **10/11/2025 – Crowd Unlock #2: Progress Update**
+
+  * Enable full endless runner mode + leaderboard.
+  * Promote real-time progress and top scores; nudge via email.
+* **10/12/2025 – Crowd Unlock #3: Door Open – Discount Active**
+
+  * First discount threshold expected to be reached; auto-issue codes to verified emails.
+  * Visually open Door #3 with celebratory animation, confetti, and updated freebies.
+* **10/13/2025 – Crowd Unlock #4: Last Chance**
+
+  * Final push; highlight remaining tier(s) and countdown timer.
+  * Post-campaign wrap-up component and “thank you” state.
+
+> **Core mechanic:** Each valid game session adds points to a **global counter**. Hitting thresholds unlocks sitewide rewards. A “speakeasy” door opens at each tier (visual metaphor + short hallway walk-through animation).
+
+---
+
+## 1) Game & UX Overview
+
+**Genre:** 2D endless runner with 32-bit/pixel-art vibe.
+
+**Player Avatar:** A playful bear in streetwear.
+
+**Setting:** Forest path with occasional cabins, speakeasy doors, and lanterns. Non-violent chasers are “camp patrollers.”
+
+**Lanes:** 3 lanes (left/center/right). Obstacles include trees, logs, rocks, cabins, patrollers.
+
+**Controls:**
+
+* **Desktop:** A/D or Left/Right arrows to change lanes; W/Up to jump; S/Down to duck/slide.
+* **Mobile:** Swipe left/right to change lanes; swipe up to jump; swipe down to slide. Tap to start; pause button in HUD.
+
+**Difficulty Curve:** Speed increases over time; obstacle density ramps every N seconds. Max speed cap; spawn patterns rotate.
+
+**Collectibles:** Socks and underwear icons. Optional “key” token to trigger door animation in-run.
+
+**Power-ups (optional v1.1+):**
+
+* Magnet (pulls collectibles)
+* Shield (one-hit save)
+* Slow-mo (brief slowdown)
+
+**Session End:** Collision without shield ends run. Score = distance + collectibles + combo multipliers.
+
+**Anti-cheat:** Client-side heuristics + server validation of score/time/speed. Rate limit submissions. Signed session nonce. Optional bot check.
+
+**Accessibility:** High-contrast UI, text scale, flashing safe (>3 Hz), keyboard + swipe, descriptive alt text.
+
+---
+
+## 2) Rewards & Crowd Unlock Logic
+
+**Tier thresholds (cumulative community points):**
+
+* **Tier 1 – 100,000 pts:** 15% off + free socks
+* **Tier 2 – 300,000 pts:** 20% off + free underwear
+* **Tier 3 – 500,000 pts:** 30% off sitewide
+* **Tier 4 – 1,000,000 pts:** 40% off sitewide
+
+**Point contribution model:**
+
+* Each valid session contributes `min(rounded_score, SCORE_CAP_PER_RUN)` to the global pool.
+* Suggested `SCORE_CAP_PER_RUN = 50,000` to prevent farming.
+* Only **verified** emails count toward **leaderboard posting** and **coupon delivery**.
+
+**Coupon logistics:**
+
+* Unlock states map to Shopify (or fallback pre-generated codes). Codes are delivered by email (Klaviyo/SES) upon tier unlock + user verification.
+* If a player verified before the unlock, auto-email when tier flips.
+
+**Visuals:**
+
+* Locked doors are dim with chains; unlocked doors glow and swing open; player briefly “walks through” to a lounge-like screen revealing the reward.
+
+---
+
+## 3) Art Direction & Audio
+
+**Style:** 32-bit pixel-art with cozy speakeasy vibe. Color palette: forest greens, warm lantern ambers, neon speakeasy accents.
+
+**Characters & Props:** Bear avatar + 2–3 patroller variants; trees, logs, cabins, doors, lanterns, socks/underwear pickups.
+
+**Animations:** Door open (tiers), bear run/jump/slide; collectible sparkle.
+
+**Audio:** Background loop; pickup chime; door-open flourish; game-over sting. Mute toggle.
+
+---
+
+## 4) Tech Stack & Hosting
+
+**Frontend:** Next.js (App Router) + TypeScript; Phaser 3 (preferred) or Pixi.js for the runner; Tailwind for UI; Vite for dev in the game subpackage if needed.
+
+**Backend:** Node.js (Express or Next Route Handlers) + TypeScript; Prisma ORM; PostgreSQL (Aurora Serverless v2) or Supabase (fast path). WebSocket (Socket.IO) for live progress bar.
+
+**Hosting Options:**
+
+* **AWS-first:**
+
+  * Frontend: S3 + CloudFront (or Amplify Hosting)
+  * Backend: Lambda (via API Gateway) or ECS Fargate; RDS Aurora Serverless (Postgres)
+  * Email: SES
+* **Shopify integration:**
+
+  * Private app to mint discount codes via Admin API (PriceRules + DiscountCodes)
+  * Embedded app page or standalone landing page with Buy Buttons; share SSO optional
+
+> **Decision:** Start with standalone landing on AWS (fast, controllable). Integrate Shopify Admin API for live code creation, or import a pool of single-use codes.
+
+---
+
+## 5) Data Model (Prisma-style)
+
+```
+model User {
+  id            String   @id @default(cuid())
+  email         String   @unique
+  emailVerified DateTime?
+  displayName   String?
+  createdAt     DateTime @default(now())
+  scores        Score[]
+  consent       Boolean  @default(false) // marketing opt-in
+}
+
+model Score {
+  id           String   @id @default(cuid())
+  userId       String
+  value        Int      // server-validated
+  distance     Int
+  collectibles Int
+  durationMs   Int
+  createdAt    DateTime @default(now())
+  user         User     @relation(fields: [userId], references: [id])
+}
+
+model LeaderboardEntry { // denormalized nightly or on submit
+  id        String   @id @default(cuid())
+  userId    String
+  bestScore Int
+  rank      Int?
+  updatedAt DateTime @updatedAt
+}
+
+model CrowdProgress {
+  id         Int      @id @default(1)
+  total      BigInt   // cumulative valid points
+  tier       Int      @default(0) // 0..4
+  updatedAt  DateTime @updatedAt
+}
+
+model RewardTier {
+  id          Int     @id // 1..4
+  threshold   BigInt
+  label       String
+  discountPct Int
+  freebies    String // e.g., "free socks"
+  codeRuleId  String? // Shopify PriceRule ID
+}
+
+model CouponIssue {
+  id        String   @id @default(cuid())
+  userId    String
+  tierId    Int
+  code      String
+  sentAt    DateTime?
+}
+
+model EventLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  kind      String
+  payload   Json
+  createdAt DateTime @default(now())
+}
+```
+
+---
+
+## 6) API Endpoints
+
+**Auth & Email**
+
+* `POST /api/auth/request-code` → send magic-link or 6-digit code.
+* `POST /api/auth/verify` → verify code, set session; mark `emailVerified`.
+
+**Gameplay**
+
+* `POST /api/game/start` → returns `sessionNonce`, current speed profile, and
+  public params (seed). Logs start time.
+* `POST /api/game/submit` → { sessionNonce, score, distance, collectibles, durationMs, clientHash }.
+
+  * Validate: plausible speed curve vs duration; cap; frequency; signatures.
+  * On success: store Score, update LeaderboardEntry, increment CrowdProgress (with cap).
+
+**Progress & Leaderboard**
+
+* `GET /api/progress` → { total, tier, nextThreshold, percentToNext }
+* `GET /api/leaderboard?range=day|week|all&limit=100` → top scores + display names.
+* `GET /api/user/me` → profile + best score.
+
+**Rewards**
+
+* `GET /api/reward/current` → current tier + perks.
+* `POST /api/reward/claim` → if verified, create/find coupon for current tier and email it.
+
+**Webhook (Shopify optional)**
+
+* `/api/webhooks/shopify/price-rule-updates` → syncs PriceRule/DiscountCodes.
+
+**Realtime (WebSocket)**
+
+* `progress:update` broadcast on submission.
+
+---
+
+## 7) Frontend Pages & States
+
+* `/` Landing + Door #1 animation; email capture modal; global progress bar.
+* `/play` Runner canvas + HUD (score, distance, collectibles, speed-up warning, pause). CTA to verify email to post score.
+* `/leaderboard` Global & friends (if we later add social); pagination; search by display name.
+* `/rewards` Current tier, perks, FAQs, how to claim.
+* `/legal/*` Terms, Privacy, Rules.
+* **Modals/Toasts:** Email verify, score submitted, reward unlocked, code sent.
+
+**HUD Elements:**
+
+* Score counter, distance meter, collectible counter, lives/shield icon (if added), speed bar, pause.
+
+**Animations:** Door open at tier change; hallway walk w/ parallax; confetti.
+
+---
+
+## 8) Scoring & Balancing (initial)
+
+```
+score = floor(distance * 1.0) + (collectibles * 250) + comboBonus
+comboBonus: +50 per 10s survived without collision
+speed ramp: +5% every 15s up to 250% base
+SCORE_CAP_PER_RUN = 50_000
+```
+
+**Spawn patterns:** Weighted lanes; seed-based repeatability; avoid impossible patterns.
+
+**Session length target:** Median 60–90 seconds.
+
+---
+
+## 9) Anti-cheat & Quality Gates
+
+* Server validates duration/speed/score relationship.
+* Signed `sessionNonce` issued from `/game/start`.
+* Hash check of event timeline (optional v1.1): client sends compressed action ticks; server verifies plausibility.
+* Rate limit submissions/IP; cool-down per user.
+* ReCAPTCHA or hCaptcha on suspicious behavior.
+* Manual review queue for top 1% scores.
+
+---
+
+## 10) Shopify/AWS Integration Plan
+
+**Option A – Live code minting (Shopify Admin API):**
+
+* Create PriceRules for each tier; mint single-use codes on claim.
+* Store `codeRuleId` in `RewardTier`.
+* Send via SES/Klaviyo.
+
+**Option B – Pre-generated codes:**
+
+* Upload CSV of single-use codes per tier; pop one on claim; mark used.
+
+**Email flow:**
+
+* Magic link → on verify, prompt marketing opt-in.
+* On new unlock, cron job emails all verified players who haven’t claimed a code at that tier.
+
+---
+
+## 11) Analytics & Experimentation
+
+**Core events:**
+
+* `page_view`, `email_request`, `email_verify_success`, `game_start`, `game_end` (with stats), `score_submit_success`, `score_rejected`, `reward_claim`, `share_click`, `leaderboard_view`.
+
+**KPIs:**
+
+* DAU, plays/user, median session length; verification rate; submission acceptance rate; conversion to claim; total codes issued; tier ETA vs plan.
+
+**A/B (v1.1):**
+
+* Speed curve variants; collectible values; CTA copy; email gate timing.
+
+---
+
+## 12) Security, Privacy, Compliance
+
+* Hash & salt session tokens; HTTPS everywhere; CSP and SRI.
+* Store minimal PII (email). Explain purpose, retention, opt-out.
+* Age gate 13+; avoid mature themes.
+* Data export/delete endpoint for GDPR/CCPA.
+
+---
+
+## 13) Performance Targets
+
+* First contentful paint < 2.0s on 4G.
+* Game loop 60 FPS on modern mobile; degrade gracefully to 30.
+* API p95 < 300ms; WebSocket updates near-real-time (<200ms).
+
+---
+
+## 14) Acceptance Criteria (v1.0)
+
+* Playable runner on mobile + desktop with 3 lanes, jump/slide, increasing speed.
+* Email verification flow works; verified users can post scores.
+* Leaderboard shows top 100 (with anti-cheat filters) and updates.
+* Crowd progress bar increases with valid submissions; thresholds trigger door animations.
+* Reward claim emails current tier coupon; Shopify codes function at checkout.
+* Basic analytics populated; admin view shows totals and recent events.
+
+---
+
+## 15) Implementation Milestones
+
+1. **Scaffold & infra (2–3 days):** Next.js app, Prisma, DB, Auth flow, basic pages, SES/Klaviyo wiring.
+2. **Runner core (3–5 days):** Phaser scene, lane input, obstacles, collisions, scoring, HUD.
+3. **Backend game APIs (2 days):** `/game/start`, `/game/submit`, validation, progress updates.
+4. **Leaderboard + progress (1–2 days):** Queries, caching, WebSocket broadcasts.
+5. **Rewards + Shopify (2–3 days):** PriceRules or pre-generated codes; claim flow.
+6. **Polish (2–3 days):** Art, sounds, door animations, accessibility, QA.
+
+---
+
+## 16) Cursor Prompt – Repo Bootstrap
+
+Use this **single prompt** in Cursor to scaffold the project:
+
+```
+You are building a production-ready web game campaign per the spec below. Create a monorepo with Turborepo: apps/web (Next.js TypeScript), apps/game (Phaser 3 TypeScript), packages/ui (Tailwind components), packages/types, packages/config. Configure ESLint, Prettier, Husky. Add Dockerfile for server. Use pnpm.
+
+Implement:
+- Auth: passwordless email (magic link or 6-digit code) with Next Auth custom provider; Prisma/Postgres.
+- APIs: /api/auth/*, /api/game/start, /api/game/submit, /api/progress, /api/leaderboard, /api/reward/*.
+- DB schema exactly as provided in the spec (Prisma). Migrate.
+- Realtime: Socket.IO in Next.js server; progress:update broadcasts.
+- Web: landing with door animation (Framer Motion), progress bar, email capture modal; pages /play, /leaderboard, /rewards; Tailwind + shadcn/ui.
+- Game: Phaser 3 endless runner with 3 lanes, jump/slide, increasing speed, obstacles (trees, logs, cabins, patrollers), collectibles (socks, underwear), score HUD; mobile swipes + keyboard input; pause; game over UI.
+- Validation: server checks (duration vs score, speed curve, caps); sessionNonce from /game/start used in /game/submit.
+- Leaderboard: top 100 with pagination; user’s best highlighted; anti-cheat flags hidden from UI.
+- Rewards: RewardTier seeds with thresholds; implement claim route that calls placeholder Shopify service; email code via SES/Klaviyo provider abstraction.
+- Analytics: simple event logger endpoint + client helper. Track core events.
+- Config: environment variables for DB, JWT, email provider, Shopify; README with setup.
+
+Deliver working code with unit tests for core validators and API handlers. Include seeds for tiers and a mock code generator for local dev.
+```
+
+---
+
+## 17) Task Checklist (for Cursor)
+
+* [ ] Create Turborepo; set up pnpm workspaces.
+* [ ] Next.js app with Tailwind and shadcn/ui; routing for `/`, `/play`, `/leaderboard`, `/rewards`.
+* [ ] Phaser scene in `apps/game`; export a React wrapper component in `apps/web`.
+* [ ] Implement email magic link/OTP; verification UI/flows.
+* [ ] Prisma models + migrations; seed tiers.
+* [ ] `/api/game/start` & `/api/game/submit` with validations & caps.
+* [ ] Global progress service + WebSocket broadcasts; UI progress bar.
+* [ ] Leaderboard APIs & UI; pagination; profile display names.
+* [ ] Reward claim route; Shopify adapter + fallback codes; SES/Klaviyo email send.
+* [ ] Door animations for tier unlocks; hallway walk-through screen.
+* [ ] Analytics logger + basic admin page (totals, events feed).
+* [ ] Anti-cheat: rate limiting, nonce, validation; review queue.
+* [ ] Accessibility pass; performance budget; mobile QA.
+* [ ] Dockerfile + GitHub Actions for CI (lint, typecheck, tests); deploy scripts.
+
+---
+
+## 18) Open Questions for Stakeholders
+
+1. **Visuals/Brand:** Provide logo, color tokens, typography, sample pixel-art references, and mascot styling.
+2. **Copy & Legal:** Door/teaser copy, rules/eligibility (geographies, age), terms & privacy, disclosure for discounts/freebies.
+3. **Discount Strategy:** Confirm exact freebies (“free socks”/“free underwear” SKUs, min subtotal?), code stacking rules, expiration.
+4. **Email Provider:** Klaviyo vs SES? Provide API keys + sender domain.
+5. **Shopify Setup:** Store domain, Admin API creds, approach (live minting vs pre-generated pools), applicable collections.
+6. **Fraud Tolerance:** Final `SCORE_CAP_PER_RUN`, submission cooldowns, manual review policy.
+7. **Analytics:** GA4/Segment/Amplitude? Event naming and dashboards.
+8. **Localization:** English-only or locales? Currency & price rules by market.
+9. **Accessibility/DEI:** Any content dos/don’ts beyond the non-violent chaser framing.
+10. **Post-Campaign:** Do tiers reset after 10/13? Archive experience or keep game live with evergreen rewards?
+
+---
+
+## 19) Handoff Notes
+
+* Provide `.env.example` covering DB, auth secret, AWS/Shopify/Klaviyo keys.
+* Include seeds and fixture sprites for local dev; document how to swap art.
+* Provide balance knobs in a JSON config (speed ramp, spawn weights, collectible value, caps).
+* Document how to purge fraudulent scores and re-rank.
+
+---
+
+**This brief is intended to be pasted into Cursor to scaffold and implement the full experience.**

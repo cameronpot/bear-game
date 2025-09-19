@@ -1,0 +1,86 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String   @id @default(cuid())
+  email         String   @unique
+  emailVerified DateTime?
+  displayName   String?
+  createdAt     DateTime @default(now())
+  scores        Score[]
+  consent       Boolean  @default(false) // marketing opt-in
+  
+  @@map("users")
+}
+
+model Score {
+  id           String   @id @default(cuid())
+  userId       String
+  value        Int      // server-validated
+  distance     Int
+  collectibles Int
+  durationMs   Int
+  createdAt    DateTime @default(now())
+  user         User     @relation(fields: [userId], references: [id])
+  
+  @@map("scores")
+}
+
+model LeaderboardEntry { // denormalized nightly or on submit
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  bestScore Int
+  rank      Int?
+  updatedAt DateTime @updatedAt
+  
+  @@map("leaderboard_entries")
+}
+
+model CrowdProgress {
+  id         Int      @id @default(1)
+  total      BigInt   // cumulative valid points
+  tier       Int      @default(0) // 0..4
+  updatedAt  DateTime @updatedAt
+  
+  @@map("crowd_progress")
+}
+
+model RewardTier {
+  id          Int     @id // 1..4
+  threshold   BigInt
+  label       String
+  discountPct Int
+  freebies    String // e.g., "free socks"
+  codeRuleId  String? // Shopify PriceRule ID
+  
+  @@map("reward_tiers")
+}
+
+model CouponIssue {
+  id        String   @id @default(cuid())
+  userId    String
+  tierId    Int
+  code      String
+  sentAt    DateTime?
+  
+  @@map("coupon_issues")
+}
+
+model EventLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  kind      String
+  payload   Json
+  createdAt DateTime @default(now())
+  
+  @@map("event_logs")
+}

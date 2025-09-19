@@ -1,0 +1,363 @@
+2025-09-19T19:09:41.788832Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\next-env.d.ts"), AnchoredSystemPathBuf("apps\\web")}
+2025-09-19T19:09:41.788893Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:09:41.990613Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game")}
+2025-09-19T19:09:41.990631Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:09:42.592138Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web")}
+2025-09-19T19:09:42.592155Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:09:42.592185Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:19:39.892900Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:19:39.892931Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:19:43.793037Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:19:43.793058Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:19:47.890595Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Obstacle.ts")}
+2025-09-19T19:19:47.890616Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:19:51.891443Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T19:19:51.891463Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:19:55.600579Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\index.ts")}
+2025-09-19T19:19:55.600598Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:20:01.401507Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:20:01.401541Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:20:08.492320Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:20:08.492338Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:20:15.487649Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:20:15.487665Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:20:20.697282Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\app\\play\\page.tsx")}
+2025-09-19T19:20:20.697306Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:21:04.387463Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts"), AnchoredSystemPathBuf("apps\\game\\src\\index.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Obstacle.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:21:04.387484Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:21:04.408119Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:21:04.496682Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Obstacle.ts"), AnchoredSystemPathBuf("apps\\game\\src\\index.ts"), AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx"), AnchoredSystemPathBuf("apps\\web\\src\\app\\play\\page.tsx"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T19:21:04.496701Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }, WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:21:04.496738Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:21:04.496761Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:21:06.894913Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts"), AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts"), AnchoredSystemPathBuf("apps\\game\\src\\index.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts"), AnchoredSystemPathBuf("apps\\web\\src\\app\\play\\page.tsx"), AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Obstacle.ts")}
+2025-09-19T19:21:06.894937Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }, WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:21:06.894963Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:21:06.895000Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:24:07.088073Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:24:07.088096Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:24:12.796862Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:24:12.796884Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:24:26.898399Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\index.ts")}
+2025-09-19T19:24:26.898419Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:24:36.893055Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:24:36.893079Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:24:42.193086Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:24:42.193100Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:24:46.498898Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:24:46.498921Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:24:54.688676Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:24:54.688695Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:25:06.490236Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components"), AnchoredSystemPathBuf("apps\\web\\src\\components\\SimpleGameTest.tsx")}
+2025-09-19T19:25:06.490255Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:25:06.596882Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\SimpleGameTest.tsx")}
+2025-09-19T19:25:06.596905Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:25:13.995787Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\app\\play\\page.tsx")}
+2025-09-19T19:25:13.995808Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:25:20.394601Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\app\\play\\page.tsx")}
+2025-09-19T19:25:20.394623Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:25:35.397884Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\SimpleGameTest.tsx"), AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx"), AnchoredSystemPathBuf("apps\\web\\src\\app\\play\\page.tsx"), AnchoredSystemPathBuf("apps\\game\\src\\index.ts")}
+2025-09-19T19:25:35.397903Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }, WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:25:35.397927Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:25:35.397952Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:27:29.493552Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:27:29.493573Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:27:43.702991Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\SimpleGameScene.ts"), AnchoredSystemPathBuf("apps\\game\\src\\scenes")}
+2025-09-19T19:27:43.703009Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:27:43.796462Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\SimpleGameScene.ts")}
+2025-09-19T19:27:43.796487Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:27:53.492700Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\SimpleBearGame.ts"), AnchoredSystemPathBuf("apps\\game\\src")}
+2025-09-19T19:27:53.492722Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:27:53.694606Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\SimpleBearGame.ts")}
+2025-09-19T19:27:53.694621Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:27:59.701536Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:27:59.701559Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:28:10.493980Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:28:10.493997Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:28:10.519267Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:28:10.591078Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\SimpleBearGame.ts"), AnchoredSystemPathBuf("apps\\game\\src\\scenes\\SimpleGameScene.ts"), AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:28:10.591095Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }, WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:28:10.591122Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:28:10.591149Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:28:44.794505Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:28:44.794525Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:28:50.393569Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:28:50.393590Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:28:55.687721Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:28:55.687738Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:29:01.389221Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:29:01.389242Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:29:06.687825Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:29:06.687851Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:29:15.191400Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:29:15.191419Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:29:15.191447Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:29:56.388480Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:29:56.388505Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:30:09.197828Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:30:09.197852Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:30:09.204960Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:30:39.001706Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:30:39.001732Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:30:55.989676Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:30:55.989707Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:31:06.888265Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:31:06.888287Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:31:06.912031Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:31:11.687762Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\SimpleGameScene.ts")}
+2025-09-19T19:31:11.687786Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:31:11.690842Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:31:13.101015Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:31:13.101051Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:31:13.101116Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:31:13.194918Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\SimpleBearGame.ts")}
+2025-09-19T19:31:13.194939Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:31:13.198396Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:32:27.093506Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:32:27.093525Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:32:32.588736Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\app\\play\\page.tsx")}
+2025-09-19T19:32:32.588757Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:32:37.795009Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\app\\play\\page.tsx")}
+2025-09-19T19:32:37.795025Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:32:37.891831Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\app\\play\\page.tsx")}
+2025-09-19T19:32:37.891850Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:32:37.891893Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:32:56.088706Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx"), AnchoredSystemPathBuf("apps\\web\\src\\app\\play\\page.tsx")}
+2025-09-19T19:32:56.088726Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:32:56.113120Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:32:56.199721Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\app\\play\\page.tsx"), AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:32:56.199744Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:32:56.199788Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:34:25.595031Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:34:25.595050Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:34:29.890260Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:34:29.890282Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:34:29.993494Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:34:29.993519Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:34:29.993550Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:34:36.488272Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:34:36.488294Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:34:42.689128Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:34:42.689148Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:34:48.587442Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:34:48.587457Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:34:55.393292Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:34:55.393313Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:35:02.392859Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Obstacle.ts")}
+2025-09-19T19:35:02.392884Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:35:20.196009Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Obstacle.ts")}
+2025-09-19T19:35:20.196029Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:35:20.196061Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:36:56.192520Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:36:56.192612Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:36:56.199677Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:38:56.197036Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:38:56.197064Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:39:04.394319Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:39:04.394342Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:39:12.090190Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:39:12.090214Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:39:24.000271Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:39:24.000288Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:39:32.596145Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:39:32.596165Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:39:40.390311Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:39:40.390328Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:39:49.497454Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:39:49.497471Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:39:56.297154Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:39:56.297174Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:40:07.592071Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:40:07.592090Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:40:07.702246Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T19:40:07.702273Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:40:07.702322Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:40:22.889728Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:40:22.889746Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:40:31.901362Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:40:31.901384Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:40:52.691852Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts"), AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:40:52.691871Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:40:52.691897Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:42:19.894824Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\app\\play\\page.tsx")}
+2025-09-19T19:42:19.894853Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:42:25.402636Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:42:25.402725Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:42:30.101142Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:42:30.101160Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:42:36.493673Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\config.ts")}
+2025-09-19T19:42:36.493691Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:42:49.887232Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:42:49.887247Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:42:59.601546Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:42:59.601571Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:43:06.601866Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:43:06.601890Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:43:25.002437Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts"), AnchoredSystemPathBuf("apps\\game\\src\\config.ts"), AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx"), AnchoredSystemPathBuf("apps\\web\\src\\app\\play\\page.tsx")}
+2025-09-19T19:43:25.002457Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }, WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:43:25.002485Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:43:25.002519Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:45:58.688448Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:45:58.688468Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:46:30.891031Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:46:30.891048Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:46:41.194544Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:46:41.194562Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:46:49.487850Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:46:49.487866Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:47:10.192059Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:47:10.192075Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:47:10.221113Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:47:10.295296Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:47:10.295320Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:47:10.295352Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:48:08.695419Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\src\\components\\GameCanvas.tsx")}
+2025-09-19T19:48:08.695440Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-19T19:48:08.695482Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:50:05.991814Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:50:05.991833Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:50:14.788370Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:50:14.788397Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:50:22.991269Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:50:22.991289Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:50:29.090063Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T19:50:29.090091Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:50:36.890870Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:50:36.890895Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:50:36.989223Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:50:36.989241Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:50:36.989267Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:50:45.102541Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T19:50:45.102559Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:50:51.801934Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:50:51.801952Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:51:10.690425Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T19:51:10.690440Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:51:10.690456Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:52:41.200709Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T19:52:41.200740Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:52:41.200784Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:52:58.197185Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T19:52:58.197216Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:53:07.692145Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T19:53:07.692162Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:53:17.091635Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:53:17.091654Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:53:17.190534Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:53:17.190550Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:53:17.190573Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:53:26.893675Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T19:53:26.893695Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:53:40.293332Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:53:40.293350Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:53:52.798417Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:53:52.798438Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:54:04.488316Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T19:54:04.488336Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:54:04.488361Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T19:58:41.088698Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T19:58:41.088726Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:58:48.701711Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Obstacle.ts")}
+2025-09-19T19:58:48.701731Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:58:57.500201Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:58:57.500223Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:59:17.901488Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Obstacle.ts"), AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T19:59:17.901512Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T19:59:17.901544Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T20:16:31.393751Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:16:31.393774Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:16:42.600162Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:16:42.600194Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:16:50.887632Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:16:50.887649Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:17:00.389982Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:17:00.389999Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:17:00.390024Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T20:21:51.496518Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T20:21:51.496540Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:21:59.597045Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:21:59.597063Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:22:05.897635Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:22:05.897654Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:22:23.096988Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts"), AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:22:23.097007Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:22:23.097039Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T20:24:13.688836Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:24:13.688861Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:24:23.488678Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:24:23.488698Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:24:31.988508Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T20:24:31.988527Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:24:44.098302Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T20:24:44.098321Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:24:50.893161Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\index.ts")}
+2025-09-19T20:24:50.893181Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:25:10.992933Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\index.ts"), AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T20:25:10.992959Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:25:11.011828Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T20:27:29.692311Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:27:29.692335Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:27:38.592972Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:27:38.592995Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:27:45.101822Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:27:45.101843Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:27:53.088527Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:27:53.088549Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:28:15.990636Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:28:15.990655Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:28:15.990684Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T20:29:38.091227Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:29:38.091244Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:29:45.390633Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T20:29:45.390649Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:29:51.190335Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T20:29:51.190355Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:30:11.198774Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts"), AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T20:30:11.198796Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:30:11.198826Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T20:31:57.191202Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:31:57.191225Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:32:11.696679Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:32:11.696701Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:32:11.696735Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T20:42:45.587398Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\index.ts")}
+2025-09-19T20:42:45.587423Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:42:45.702342Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\index.ts")}
+2025-09-19T20:42:45.702358Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:42:45.702382Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T20:42:54.095300Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T20:42:54.095317Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:42:54.188982Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T20:42:54.189006Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:42:54.189043Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T20:43:03.192764Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T20:43:03.192785Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:43:10.494567Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts")}
+2025-09-19T20:43:10.494589Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:43:23.688075Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:43:23.688095Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:43:34.602294Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:43:34.602317Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:43:45.093434Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:43:45.093454Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:43:54.401266Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:43:54.401294Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:44:16.190603Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Player.ts"), AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts"), AnchoredSystemPathBuf("apps\\game\\src\\index.ts")}
+2025-09-19T20:44:16.190626Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:44:16.193602Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T20:45:59.993855Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:45:59.993876Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:46:21.392740Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:46:21.392761Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:46:21.392793Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T20:49:08.689870Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:49:08.689893Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:49:08.793726Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:49:08.793750Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:49:08.793789Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T20:49:31.587689Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\scenes\\GameScene.ts")}
+2025-09-19T20:49:31.587706Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T20:49:31.587733Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-19T22:10:27.900573Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\game\\src\\objects\\Collectible.ts")}
+2025-09-19T22:10:27.900645Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("game"), path: AnchoredSystemPathBuf("apps\\game") }}))
+2025-09-19T22:10:27.900718Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
